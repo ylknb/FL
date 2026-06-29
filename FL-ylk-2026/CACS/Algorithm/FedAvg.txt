@@ -1,0 +1,12 @@
+python Main_baseline.py \
+  --optimizer SGD \
+  --no_critical \
+  --no_compression \
+  --scheduler classic \
+  --alpha 0.3
+
+
+(ylk) user1@ubuntu:~/ylk/KDD-2023-CriticalFL-main$ python Main_baseline.py   --optimizer SGD   --no_critical   --no_compression   --scheduler classic   --alpha 0.5
+/data/share/home/user1/.conda/envs/ylk/lib/python3.9/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[LOG] CSV will be written to: logs/criticalfl_20260106_215151/metrics.csv
